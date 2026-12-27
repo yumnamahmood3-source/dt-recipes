@@ -1,0 +1,151 @@
+:root {
+    --indigo: #3E4095;
+    --text: #333333;
+    --bg: #f6e4fb;
+    --line: #36043d;
+    --footerText: #6B7090;
+    --bg2: #e7cef6;
+    --bg3: #dfdfdf;
+    --recipeTitle: #5f0254;
+    --textSize: 18px;
+    --HFtextSize: 15px;
+}
+ 
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 1.3%; 
+    padding: 10px 20px;
+} 
+
+body {
+    font-family: "Patrick Hand", cursive;
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+header { 
+    background-color: var(--bg2);
+    padding: 8px;
+    padding-left: 3px;
+    border-bottom: 1px solid var(--line);
+    font-size: var(--HFtextSize);
+}
+
+h1 {
+    color: var(--indigo);
+}
+
+a:hover {
+  background-color: rgb(243, 203, 223);
+}
+ 
+nav ul {
+  list-style: none;
+  margin: 10px;
+  padding: 0;
+  display: inline-flex;
+  gap: 20px; 
+}
+
+.recipeList {
+    list-style: none;
+    padding: 0;
+}
+
+article {
+    background-color: var(--bg3) ;
+    border-radius: 25px;
+    border: var(--recipeTitle) 2px dotted;
+    padding: 20px;
+    margin: 10px;
+    display: inline-block;
+}
+
+article a:hover {
+    color: var(--indigo);
+}
+
+article h2 {
+    font-weight: 700;
+    font-style: italic;
+}
+
+article p{
+    color: var(--text);
+}
+ 
+footer {
+    border-top: 1px solid var(--line) ;
+    background-color: var(--bg2);
+    color: var(--footerText);
+    font-size: var(--HFtextSize);
+}
+
+footer h4{
+    padding-left: 12px;
+    font-size: 1rem;
+    color: var(--text);
+}
+ 
+footer p{
+    background-color: rgb(42, 2, 23); 
+    margin: 0; 
+    padding-left: 18px;
+}
+
+/* Recipe pages styling */
+
+.recipe img {
+    max-width: 25%;
+    display: block;
+    height: auto;
+}
+
+.recipe h2 {
+    color: var(--recipeTitle);
+}
+
+.recipe p {
+    font-style: italic;
+    color: var(--line);
+    font-size: var(--textSize) ; 
+}
+
+.recipe h3 {
+    text-decoration: wavy underline 2px;
+    font-size: var(--textSize);
+}
+
+.recipe ul {
+    list-style-type: square;
+    font-size: var(--textSize);
+}
+
+.recipe ol {
+    list-style-type: decimal;
+    font-size: var(--textSize);
+}
+
+section {
+    background-color: var(--bg3);
+    border-radius: 20px;
+    padding:12px;
+    margin: 10px;
+    display: inline-block;
+
+}
+
+.recipe a {
+    display: inline-flex;
+    gap: 7px;
+}
+
+.recipe strong {
+    text-decoration: solid underline 1px;
+}
